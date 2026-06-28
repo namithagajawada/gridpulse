@@ -582,3 +582,26 @@ button:disabled { opacity: .5; cursor: not-allowed; }
   .hero { grid-template-columns: 1fr; padding-top: 6vh; }
   .flow-row, .feature-grid { grid-template-columns: 1fr; }
 }
+
+/* ============================================================
+   Add-account form + delete control
+   ============================================================ */
+.add-account-form {
+  display: flex; flex-direction: column; gap: 7px;
+  background: var(--panel-raised); border: 1px solid var(--line);
+  border-radius: 8px; padding: 10px; margin-bottom: 12px;
+}
+.add-account-form input, .add-account-form select {
+  font-size: 12.5px; padding: 7px 9px; margin-bottom: 0;
+}
+.form-error { color: var(--red); font-size: 11px; }
+
+.account-name {
+  display: flex; justify-content: space-between; align-items: center;
+}
+.delete-account-btn {
+  opacity: 0; color: var(--muted); font-size: 14px; padding: 0 4px;
+  transition: opacity .15s, color .15s;
+}
+.account-card:hover .delete-account-btn { opacity: 1; }
+.delete-account-btn:hover { color: var(--red); }
